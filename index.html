@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>فيسبوك - تسجيل الدخول أو الاشتراك</title>
+    
+    <link rel="stylesheet" href="css/style.css">
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+<div class="announcement-bar">
+    <div class="ticker-text">هندسة وبرمجة المهندس عزالدين جمال  ..</div>
+</div>
+
+<header class="top-header">
+    <div class="header-container">
+        <div class="logo-area">
+            <a href="#" class="fb-text-logo">facebook</a>
+        </div>
+        <nav class="login-form-area">
+            <form class="login-form">
+                <div class="input-field-group">
+                    <label>البريد الإلكتروني أو الهاتف</label>
+                    <input type="email" required>
+                </div>
+                <div class="input-field-group password-group">
+                    <label>كلمة السر</label>
+                    <input type="password" id="login-pass" required>
+                    <i class="fas fa-eye toggle-password" onclick="togglePasswordVisibility('login-pass', this)"></i>
+                    <a href="#" class="forgot-link">هل نسيت الحساب؟</a>
+                </div>
+                <div class="submit-field">
+                    <input type="submit" value="تسجيل الدخول" class="btn-login">
+                </div>
+            </form>
+        </nav>
+    </div>
+</header>
+
+<main class="main-wrapper">
+    <div class="content-container">
+        
+        <section class="info-aside">
+            <h2 class="welcome-text">فيسبوك يمنحك إمكانية التواصل والاتصال بالهاتف والأشخاص المحيطين بك في حياتك.</h2>
+            <div class="image-box">
+                <img src="images/hj.png" alt="اتصال فيسبوك العالمي" class="responsive-img">
+            </div>
+        </section>
+
+        <section class="register-card">
+            <div class="card-header">
+                <h1>إنشاء حساب جديد</h1>
+                <p>إنه مجاني وسيبقى كذلك دائماً.</p>
+            </div>
+            
+            <form class="register-form">
+                <div class="row-inputs">
+                    <input type="text" placeholder="الاسم الأول" required class="form-control">
+                    <input type="text" placeholder="اسم العائلة" required class="form-control">
+                </div>
+                
+                <input type="email" placeholder="رقم الهاتف المحمول أو البريد الإلكتروني" required class="form-control full-width">
+                
+                <div class="password-wrapper">
+                    <input type="password" id="reg-pass" placeholder="كلمة سر جديدة" required class="form-control full-width">
+                    <i class="fas fa-eye toggle-password-reg" onclick="togglePasswordVisibility('reg-pass', this)"></i>
+                </div>
+                
+                <div class="form-group-selection">
+                    <label class="section-title">تاريخ الميلاد</label>
+                    <div class="select-triad">
+                        <select aria-label="اليوم" class="select-control"><option>اليوم</option><option>1</option><option>2</option></select>
+                        <select aria-label="الشهر" class="select-control"><option>الشهر</option><option>يناير</option><option>فبراير</option></select>
+                        <select aria-label="السنة" class="select-control"><option>السنة</option><option>2026</option><option>2025</option></select>
+                    </div>
+                </div>
+                
+                <div class="form-group-selection">
+                    <label class="section-title">الجنس</label>
+                    <div class="radio-twins">
+                        <label class="radio-container">
+                            <input type="radio" name="gender" value="female">
+                            <span>أنثى</span>
+                        </label>
+                        <label class="radio-container">
+                            <input type="radio" name="gender" value="male">
+                            <span>ذكر</span>
+                        </label>
+                    </div>
+                </div>
+                
+                <p class="policy-terms">
+                    بالنقر على إنشاء حساب، فإنك توافق على <a href="#">الشروط</a> وتؤكد أنك قرأت <a href="#">سياسة البيانات</a> بما في ذلك <a href="#">خيار استخدام ملفات تعريف الارتباط</a>. قد تتلقى إشعارات عبر رسائل SMS.
+                </p>
+                
+                <div class="center-btn-box">
+                    <button type="submit" class="btn-submit-register">إنشاء حساب فيسبوك</button>
+                </div>
+            </form>
+        </section>
+
+    </div>
+</main>
+
+<footer class="main-footer">
+    <div class="footer-container">
+        <ul class="languages-list">
+            <li>العربية</li><li>English (US)</li><li>Français (France)</li><li>Español</li><li>Deutsch</li><li>Italiano</li>
+        </ul>
+        <hr class="footer-divider">
+        <ul class="footer-links">
+            <li><a href="#">تسجيل الدخول</a></li><li><a href="#">Messenger</a></li><li><a href="#">Facebook Lite</a></li><li><a href="#">Watch</a></li><li><a href="#">الشروط</a></li><li><a href="#">المساعدة</a></li>
+        </ul>
+        <p class="copyright-text">Meta © 2026</p>
+    </div>
+</footer>
+
+<script src="js/main.js"></script>
+
+</body>
+</html>

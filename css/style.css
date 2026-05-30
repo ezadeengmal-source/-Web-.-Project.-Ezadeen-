@@ -1,0 +1,317 @@
+:root {
+    --fb-blue: #1877f2;
+    --fb-dark-blue: #46629e;
+    --fb-bg: #f0f2f5;
+    --fb-green: #42b72a;
+    --fb-green-hover: #36a420;
+    --text-color: #1c1e21;
+    --border-color: #dddfe2;
+}
+
+body {
+    background-color: var(--fb-bg);
+    font-family: Segoe UI, Helvetica, Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    color: var(--text-color);
+}
+
+/* شريط الإعلان النصي المتحرك بسلاسة عبر الـ CSS */
+.announcement-bar {
+    background-color: #fff;
+    border-bottom: 1px solid var(--border-color);
+    overflow: hidden;
+    white-space: nowrap;
+    padding: 8px 0;
+}
+
+.ticker-text {
+    display: inline-block;
+    padding-right: 100%;
+    font-weight: bold;
+    color: var(--fb-dark-blue);
+    animation: ticker 25s linear infinite;
+}
+
+@keyframes ticker {
+    0% { transform: translate3d(100%, 0, 0); }
+    100% { transform: translate3d(-100%, 0, 0); }
+}
+
+/* الهيدر الحديث بنظام الاستجابة التلقائية */
+.top-header {
+    background-color: var(--fb-dark-blue);
+    padding: 15px 20px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.header-container {
+    max-width: 1000px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.fb-text-logo {
+    color: #fff;
+    font-size: 30px;
+    font-weight: bold;
+    text-decoration: none;
+    letter-spacing: -1px;
+}
+
+.login-form {
+    display: flex;
+    gap: 15px;
+    align-items: flex-end;
+}
+
+.input-field-group {
+    display: flex;
+    flex-direction: column;
+    color: #fff;
+}
+
+.input-field-group label {
+    font-size: 12px;
+    margin-bottom: 4px;
+}
+
+.input-field-group input {
+    border: 1px solid #1d2a4a;
+    padding: 4px 8px;
+    height: 22px;
+    border-radius: 3px;
+    direction: ltr;
+    text-align: right;
+}
+
+.password-group {
+    position: relative;
+}
+
+.toggle-password {
+    position: absolute;
+    left: 8px;
+    top: 26px;
+    color: #777;
+    cursor: pointer;
+    font-size: 13px;
+}
+
+.forgot-link {
+    color: #a3b6db;
+    font-size: 11px;
+    text-decoration: none;
+    margin-top: 4px;
+}
+
+.forgot-link:hover { text-decoration: underline; }
+
+.btn-login {
+    background-color: #4267b2;
+    color: white;
+    border: 1px solid #365899;
+    padding: 5px 12px;
+    font-weight: bold;
+    cursor: pointer;
+    border-radius: 3px;
+}
+
+.btn-login:hover { background-color: #365899; }
+
+/* جسم الحاوية الرئيسية بنظام Grid */
+.main-wrapper {
+    max-width: 1000px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+.content-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+    align-items: start;
+}
+
+.welcome-text {
+    font-size: 24px;
+    color: #0e385f;
+    line-height: 1.4;
+    font-weight: 600;
+}
+
+.image-box { margin-top: 20px; }
+.responsive-img {
+    width: 100%;
+    max-width: 450px;
+    height: auto;
+    border-radius: 8px;
+}
+
+/* كارت تسجيل الاشتراك الحديث */
+.register-card {
+    background: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+.card-header h1 {
+    font-size: 32px;
+    margin: 0 0 5px 0;
+}
+
+.card-header p {
+    color: #606770;
+    margin: 0 0 20px 0;
+    font-size: 15px;
+}
+
+.form-control {
+    background: #f5f6f7;
+    border: 1px solid var(--border-color);
+    border-radius: 5px;
+    padding: 10px;
+    font-size: 15px;
+    box-sizing: border-box;
+}
+
+.row-inputs {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 12px;
+}
+
+.row-inputs .form-control { flex: 1; }
+.full-width { width: 100%; margin-bottom: 12px; }
+
+.password-wrapper {
+    position: relative;
+    width: 100%;
+}
+
+.toggle-password-reg {
+    position: absolute;
+    left: 12px;
+    top: 14px;
+    color: #777;
+    cursor: pointer;
+}
+
+.form-group-selection {
+    margin-bottom: 12px;
+}
+
+.section-title {
+    display: block;
+    font-size: 14px;
+    color: #606770;
+    margin-bottom: 5px;
+}
+
+.select-triad {
+    display: flex;
+    gap: 10px;
+}
+
+.select-control {
+    flex: 1;
+    height: 35px;
+    border: 1px solid var(--border-color);
+    border-radius: 4px;
+    background: white;
+}
+
+.radio-twins {
+    display: flex;
+    gap: 15px;
+}
+
+.radio-container {
+    flex: 1;
+    border: 1px solid var(--border-color);
+    border-radius: 4px;
+    padding: 8px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: white;
+    cursor: pointer;
+}
+
+.policy-terms {
+    font-size: 11px;
+    color: #777;
+    line-height: 1.5;
+    margin: 15px 0;
+}
+
+.policy-terms a {
+    color: #385898;
+    text-decoration: none;
+}
+
+.center-btn-box { text-align: center; }
+
+.btn-submit-register {
+    background-color: var(--fb-green);
+    color: white;
+    font-size: 18px;
+    font-weight: bold;
+    border: none;
+    padding: 10px 30px;
+    border-radius: 6px;
+    cursor: pointer;
+    width: 70%;
+    transition: background 0.2s;
+}
+
+.btn-submit-register:hover { background-color: var(--fb-green-hover); }
+
+/* الفوتر الاحترافي */
+.main-footer {
+    background: white;
+    padding: 20px 0;
+    margin-top: 60px;
+    color: #737373;
+    font-size: 12px;
+}
+
+.footer-container {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.languages-list, .footer-links {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.footer-links a {
+    color: #737373;
+    text-decoration: none;
+}
+.footer-links a:hover { text-decoration: underline; }
+
+.footer-divider {
+    border: 0;
+    border-top: 1px solid var(--border-color);
+    margin: 10px 0;
+}
+
+.copyright-text { margin-top: 15px; }
+
+/* دعم شاشات الموبايل المتجاوبة */
+@media (max-width: 768px) {
+    .header-container { flex-direction: column; gap: 15px; }
+    .content-container { grid-template-columns: 1fr; gap: 20px; }
+    .login-form { flex-direction: column; width: 100%; align-items: stretch; }
+}
